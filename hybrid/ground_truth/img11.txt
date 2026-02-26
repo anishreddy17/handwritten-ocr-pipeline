@@ -1,0 +1,510 @@
+
+Word   0:
+  Text: 'G'
+
+Word   1:
+  Text: '='
+
+Word   2:
+  Text: '{'
+
+Word   3:
+  Text: '<'
+
+Word   4:
+  Text: 'a'
+
+Word   5:
+  Text: ','
+
+Word   6:
+  Text: 'i'
+
+Word   7:
+  Text: '>'
+
+Word   8:
+  Text: '|'
+
+Word   9:
+  Text: 'aec'
+
+Word  10:
+  Text: ';'
+
+Word  11:
+  Text: '}'
+
+Word  12:
+  Text: 'E'
+
+Word  13:
+  Text: '='
+
+Word  14:
+  Text: '{'
+
+Word  15:
+  Text: '('
+
+Word  16:
+  Text: '<'
+
+Word  17:
+  Text: 'a'
+
+Word  18:
+  Text: ','
+
+Word  19:
+  Text: 'i'
+
+Word  20:
+  Text: '>'
+
+Word  21:
+  Text: ','
+
+Word  22:
+  Text: '<'
+
+Word  23:
+  Text: 'b'
+
+Word  24:
+  Text: ','
+
+Word  25:
+  Text: 'j'
+
+Word  26:
+  Text: '>'
+
+Word  27:
+  Text: ')'
+
+Word  28:
+  Text: '|'
+
+Word  29:
+  Text: 'i'
+
+Word  30:
+  Text: '≠'
+
+Word  31:
+  Text: 'j'
+
+Word  32:
+  Text: 'and'
+
+Word  33:
+  Text: 'b'
+
+Word  34:
+  Text: '≠'
+
+Word  35:
+  Text: 'a'
+
+Word  36:
+  Text: '}'
+
+Word  37:
+  Text: '<'
+
+Word  38:
+  Text: 'x₁'
+
+Word  39:
+  Text: ','
+
+Word  40:
+  Text: 'i'
+
+Word  41:
+  Text: '>'
+
+Word  42:
+  Text: '<'
+
+Word  43:
+  Text: 'x₂'
+
+Word  44:
+  Text: ','
+
+Word  45:
+  Text: 'i'
+
+Word  46:
+  Text: '>'
+
+Word  47:
+  Text: '<'
+
+Word  48:
+  Text: 'y₁'
+
+Word  49:
+  Text: ','
+
+Word  50:
+  Text: 'i'
+
+Word  51:
+  Text: '>'
+
+Word  52:
+  Text: '<'
+
+Word  53:
+  Text: 'y₁'
+
+Word  54:
+  Text: ','
+
+Word  55:
+  Text: '3'
+
+Word  56:
+  Text: '>'
+
+Word  57:
+  Text: '<'
+
+Word  58:
+  Text: 'x₃'
+
+Word  59:
+  Text: ','
+
+Word  60:
+  Text: 'i'
+
+Word  61:
+  Text: '>'
+
+Word  62:
+  Text: '<'
+
+Word  63:
+  Text: 'y₃'
+
+Word  64:
+  Text: ','
+
+Word  65:
+  Text: '3'
+
+Word  66:
+  Text: '>'
+
+Word  67:
+  Text: 'k'
+
+Word  68:
+  Text: '='
+
+Word  69:
+  Text: '3'
+
+Word  70:
+  Text: '.'
+
+Word  71:
+  Text: 'x₁'
+
+Word  72:
+  Text: 'x₂'
+
+Word  73:
+  Text: 'x₃'
+
+Word  74:
+  Text: 'O'
+
+Word  75:
+  Text: '\'
+
+Word  76:
+  Text: '\'
+
+Word  77:
+  Text: 'o'
+
+Word  78:
+  Text: 'o'
+
+Word  79:
+  Text: '\'
+
+Word  80:
+  Text: 'f'
+
+Word  81:
+  Text: '='
+
+Word  82:
+  Text: '('
+
+Word  83:
+  Text: 'x₁'
+
+Word  84:
+  Text: '∨'
+
+Word  85:
+  Text: 'y₂'
+
+Word  86:
+  Text: ')'
+
+Word  87:
+  Text: '∧'
+
+Word  88:
+  Text: '('
+
+Word  89:
+  Text: 'x₁'
+
+Word  90:
+  Text: '∨'
+
+Word  91:
+  Text: 'y₂'
+
+Word  92:
+  Text: ')'
+
+Word  93:
+  Text: '∧'
+
+Word  94:
+  Text: '('
+
+Word  95:
+  Text: 'x₁'
+
+Word  96:
+  Text: '∨'
+
+Word  97:
+  Text: 'y₃'
+
+Word  98:
+  Text: ')'
+
+Word  99:
+  Text: '='
+
+Word 100:
+  Text: '1'
+
+Word 101:
+  Text: '.'
+
+Word 102:
+  Text: 'This'
+
+Word 103:
+  Text: 'is'
+
+Word 104:
+  Text: 'NP'
+
+Word 105:
+  Text: 'hard'
+
+Word 106:
+  Text: 'so'
+
+Word 107:
+  Text: 'the'
+
+Word 108:
+  Text: 'problem'
+
+Word 109:
+  Text: 'is'
+
+Word 110:
+  Text: 'graph'
+
+Word 111:
+  Text: 'is'
+
+Word 112:
+  Text: 'also'
+
+Word 113:
+  Text: 'NP'
+
+Word 114:
+  Text: 'hard'
+
+Word 115:
+  Text: '.'
+
+Word 116:
+  Text: '3'
+
+Word 117:
+  Text: '.'
+
+Word 118:
+  Text: 'Write'
+
+Word 119:
+  Text: 'a'
+
+Word 120:
+  Text: 'short'
+
+Word 121:
+  Text: 'note'
+
+Word 122:
+  Text: 'on'
+
+Word 123:
+  Text: 'Trackable'
+
+Word 124:
+  Text: ','
+
+Word 125:
+  Text: 'non'
+
+Word 126:
+  Text: '-'
+
+Word 127:
+  Text: 'trackable'
+
+Word 128:
+  Text: 'reduce'
+
+Word 129:
+  Text: ','
+
+Word 130:
+  Text: 'deterministic'
+
+Word 131:
+  Text: ','
+
+Word 132:
+  Text: 'and'
+
+Word 133:
+  Text: 'non'
+
+Word 134:
+  Text: 'deterministic'
+
+Word 135:
+  Text: 'polynomial'
+
+Word 136:
+  Text: 'and'
+
+Word 137:
+  Text: 'exponential'
+
+Word 138:
+  Text: '.'
+
+Word 139:
+  Text: 'Trackable'
+
+Word 140:
+  Text: 'problems'
+
+Word 141:
+  Text: ':'
+
+Word 142:
+  Text: 'Trackable'
+
+Word 143:
+  Text: 'problem'
+
+Word 144:
+  Text: 'refer'
+
+Word 145:
+  Text: 'to'
+
+Word 146:
+  Text: 'issues'
+
+Word 147:
+  Text: 'or'
+
+Word 148:
+  Text: 'challenges'
+
+Word 149:
+  Text: 'that'
+
+Word 150:
+  Text: 'can'
+
+Word 151:
+  Text: 'be'
+
+Word 152:
+  Text: 'easily'
+
+Word 153:
+  Text: 'measured'
+
+Word 154:
+  Text: 'monitored'
+
+Word 155:
+  Text: 'and'
+
+Word 156:
+  Text: 'quantified'
+
+Word 157:
+  Text: 'These'
+
+Word 158:
+  Text: 'problems'
+
+Word 159:
+  Text: 'have'
+
+Word 160:
+  Text: 'clear'
+
+Word 161:
+  Text: 'indicators'
+
+Word 162:
+  Text: 'and'
+
+Word 163:
+  Text: 'outcomes'
+
+Word 164:
+  Text: '.'
+
+Word 165:
+  Text: 'making'
+
+Word 166:
+  Text: 'it'
+
+Word 167:
+  Text: 'possible'
+
+Word 168:
+  Text: 'to'
+
+Word 169:
+  Text: 'track'

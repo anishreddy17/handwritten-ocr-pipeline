@@ -1,0 +1,366 @@
+
+Word   0:
+  Text: 'progress'
+
+Word   1:
+  Text: 'and'
+
+Word   2:
+  Text: 'asses'
+
+Word   3:
+  Text: 'the'
+
+Word   4:
+  Text: 'effectiveness'
+
+Word   5:
+  Text: 'of'
+
+Word   6:
+  Text: 'implemented'
+
+Word   7:
+  Text: 'solutions'
+
+Word   8:
+  Text: 'Addressing'
+
+Word   9:
+  Text: 'trackable'
+
+Word  10:
+  Text: 'problems'
+
+Word  11:
+  Text: 'usually'
+
+Word  12:
+  Text: 'involves'
+
+Word  13:
+  Text: 'data'
+
+Word  14:
+  Text: 'analysis'
+
+Word  15:
+  Text: 'setting'
+
+Word  16:
+  Text: 'measurable'
+
+Word  17:
+  Text: 'objectives'
+
+Word  18:
+  Text: 'and'
+
+Word  19:
+  Text: 'implementing'
+
+Word  20:
+  Text: 'tangible'
+
+Word  21:
+  Text: 'strategies'
+
+Word  22:
+  Text: '.'
+
+Word  23:
+  Text: 'Non'
+
+Word  24:
+  Text: 'trackable'
+
+Word  25:
+  Text: 'problems'
+
+Word  26:
+  Text: ':'
+
+Word  27:
+  Text: 'These'
+
+Word  28:
+  Text: 'are'
+
+Word  29:
+  Text: 'issues'
+
+Word  30:
+  Text: 'that'
+
+Word  31:
+  Text: 'are'
+
+Word  32:
+  Text: 'more'
+
+Word  33:
+  Text: 'abstract'
+
+Word  34:
+  Text: 'and'
+
+Word  35:
+  Text: 'subjective'
+
+Word  36:
+  Text: 'or'
+
+Word  37:
+  Text: 'difficult'
+
+Word  38:
+  Text: 'to'
+
+Word  39:
+  Text: 'quantify'
+
+Word  40:
+  Text: '.'
+
+Word  41:
+  Text: 'These'
+
+Word  42:
+  Text: 'problems'
+
+Word  43:
+  Text: 'lack'
+
+Word  44:
+  Text: 'clear'
+
+Word  45:
+  Text: 'measurable'
+
+Word  46:
+  Text: 'criteria'
+
+Word  47:
+  Text: 'making'
+
+Word  48:
+  Text: 'it'
+
+Word  49:
+  Text: 'challenging'
+
+Word  50:
+  Text: 'to'
+
+Word  51:
+  Text: 'track'
+
+Word  52:
+  Text: 'progress'
+
+Word  53:
+  Text: 'or'
+
+Word  54:
+  Text: 'determine'
+
+Word  55:
+  Text: 'the'
+
+Word  56:
+  Text: 'success'
+
+Word  57:
+  Text: 'of'
+
+Word  58:
+  Text: 'interventions'
+
+Word  59:
+  Text: '.'
+
+Word  60:
+  Text: 'Deterministic'
+
+Word  61:
+  Text: 'algorithm'
+
+Word  62:
+  Text: ':'
+
+Word  63:
+  Text: 'For'
+
+Word  64:
+  Text: 'a'
+
+Word  65:
+  Text: 'given'
+
+Word  66:
+  Text: 'particular'
+
+Word  67:
+  Text: 'input'
+
+Word  68:
+  Text: 'the'
+
+Word  69:
+  Text: 'computer'
+
+Word  70:
+  Text: 'will'
+
+Word  71:
+  Text: 'always'
+
+Word  72:
+  Text: 'produce'
+
+Word  73:
+  Text: 'the'
+
+Word  74:
+  Text: 'same'
+
+Word  75:
+  Text: 'output'
+
+Word  76:
+  Text: 'going'
+
+Word  77:
+  Text: 'through'
+
+Word  78:
+  Text: 'the'
+
+Word  79:
+  Text: 'same'
+
+Word  80:
+  Text: 'states'
+
+Word  81:
+  Text: 'but'
+
+Word  82:
+  Text: 'in'
+
+Word  83:
+  Text: 'the'
+
+Word  84:
+  Text: 'case'
+
+Word  85:
+  Text: 'of'
+
+Word  86:
+  Text: 'the'
+
+Word  87:
+  Text: 'non'
+
+Word  88:
+  Text: '-'
+
+Word  89:
+  Text: 'deterministic'
+
+Word  90:
+  Text: 'algorithm'
+
+Word  91:
+  Text: 'it'
+
+Word  92:
+  Text: 'is'
+
+Word  93:
+  Text: 'not'
+
+Word  94:
+  Text: 'Non'
+
+Word  95:
+  Text: 'deterministic'
+
+Word  96:
+  Text: 'algorithm'
+
+Word  97:
+  Text: ':'
+
+Word  98:
+  Text: 'For'
+
+Word  99:
+  Text: 'the'
+
+Word 100:
+  Text: 'same'
+
+Word 101:
+  Text: 'input'
+
+Word 102:
+  Text: 'the'
+
+Word 103:
+  Text: 'compiler'
+
+Word 104:
+  Text: 'may'
+
+Word 105:
+  Text: 'produce'
+
+Word 106:
+  Text: 'different'
+
+Word 107:
+  Text: 'output'
+
+Word 108:
+  Text: 'in'
+
+Word 109:
+  Text: 'different'
+
+Word 110:
+  Text: 'runs'
+
+Word 111:
+  Text: 'It'
+
+Word 112:
+  Text: 'can't'
+
+Word 113:
+  Text: 'be'
+
+Word 114:
+  Text: 'solved'
+
+Word 115:
+  Text: 'in'
+
+Word 116:
+  Text: 'polynomial'
+
+Word 117:
+  Text: 'time'
+
+Word 118:
+  Text: 'Deterministic'
+
+Word 119:
+  Text: 'Non'
+
+Word 120:
+  Text: '-'
+
+Word 121:
+  Text: 'deterministic'

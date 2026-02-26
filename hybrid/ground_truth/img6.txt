@@ -1,0 +1,243 @@
+
+Word   0:
+  Text: 'used'
+
+Word   1:
+  Text: 'in'
+
+Word   2:
+  Text: 'a'
+
+Word   3:
+  Text: 'lot'
+
+Word   4:
+  Text: 'of'
+
+Word   5:
+  Text: 'games'
+
+Word   6:
+  Text: '.'
+
+Word   7:
+  Text: 'confusion'
+
+Word   8:
+  Text: 'matrices'
+
+Word   9:
+  Text: ':'
+
+Word  10:
+  Text: 'It'
+
+Word  11:
+  Text: 'is'
+
+Word  12:
+  Text: 'a'
+
+Word  13:
+  Text: 'matrix'
+
+Word  14:
+  Text: 'that'
+
+Word  15:
+  Text: 'allows'
+
+Word  16:
+  Text: 'to'
+
+Word  17:
+  Text: 'visualize'
+
+Word  18:
+  Text: 'the'
+
+Word  19:
+  Text: 'performance'
+
+Word  20:
+  Text: 'of'
+
+Word  21:
+  Text: 'the'
+
+Word  22:
+  Text: 'classification'
+
+Word  23:
+  Text: 'machine'
+
+Word  24:
+  Text: 'learning'
+
+Word  25:
+  Text: 'algo'
+
+Word  26:
+  Text: '.'
+
+Word  27:
+  Text: 'We'
+
+Word  28:
+  Text: 'can'
+
+Word  29:
+  Text: 'know'
+
+Word  30:
+  Text: 'the'
+
+Word  31:
+  Text: 'performance'
+
+Word  32:
+  Text: '.'
+
+Word  33:
+  Text: 'Roc'
+
+Word  34:
+  Text: '-'
+
+Word  35:
+  Text: 'curve'
+
+Word  36:
+  Text: '.'
+
+Word  37:
+  Text: 'auc'
+
+Word  38:
+  Text: ':'
+
+Word  39:
+  Text: 'These'
+
+Word  40:
+  Text: 'are'
+
+Word  41:
+  Text: 'standard'
+
+Word  42:
+  Text: 'ways'
+
+Word  43:
+  Text: 'to'
+
+Word  44:
+  Text: 'calculate'
+
+Word  45:
+  Text: 'the'
+
+Word  46:
+  Text: 'performance'
+
+Word  47:
+  Text: 'of'
+
+Word  48:
+  Text: 'a'
+
+Word  49:
+  Text: 'classification'
+
+Word  50:
+  Text: 'ML'
+
+Word  51:
+  Text: 'problem'
+
+Word  52:
+  Text: '.'
+
+Word  53:
+  Text: '6'
+
+Word  54:
+  Text: '.'
+
+Word  55:
+  Text: 'Q'
+
+Word  56:
+  Text: '-'
+
+Word  57:
+  Text: 'learning'
+
+Word  58:
+  Text: 'algorithm'
+
+Word  59:
+  Text: ':'
+
+Word  60:
+  Text: 'It'
+
+Word  61:
+  Text: 'is'
+
+Word  62:
+  Text: 'a'
+
+Word  63:
+  Text: 'model'
+
+Word  64:
+  Text: '-'
+
+Word  65:
+  Text: 'free'
+
+Word  66:
+  Text: 'reinforcement'
+
+Word  67:
+  Text: 'learning'
+
+Word  68:
+  Text: 'algorithm'
+
+Word  69:
+  Text: 'to'
+
+Word  70:
+  Text: 'learn'
+
+Word  71:
+  Text: 'the'
+
+Word  72:
+  Text: 'value'
+
+Word  73:
+  Text: 'of'
+
+Word  74:
+  Text: 'an'
+
+Word  75:
+  Text: 'action'
+
+Word  76:
+  Text: 'in'
+
+Word  77:
+  Text: 'a'
+
+Word  78:
+  Text: 'particular'
+
+Word  79:
+  Text: 'state'
+
+Word  80:
+  Text: '.'

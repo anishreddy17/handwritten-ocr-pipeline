@@ -1,0 +1,354 @@
+
+Word   0:
+  Text: 'polynomial'
+
+Word   1:
+  Text: 'time'
+
+Word   2:
+  Text: ':'
+
+Word   3:
+  Text: 'An'
+
+Word   4:
+  Text: 'algorithm'
+
+Word   5:
+  Text: 'is'
+
+Word   6:
+  Text: 'said'
+
+Word   7:
+  Text: 'to'
+
+Word   8:
+  Text: 'be'
+
+Word   9:
+  Text: 'solvable'
+
+Word  10:
+  Text: 'in'
+
+Word  11:
+  Text: 'polynomial'
+
+Word  12:
+  Text: 'time'
+
+Word  13:
+  Text: 'if'
+
+Word  14:
+  Text: 'the'
+
+Word  15:
+  Text: 'number'
+
+Word  16:
+  Text: 'of'
+
+Word  17:
+  Text: 'steps'
+
+Word  18:
+  Text: 'required'
+
+Word  19:
+  Text: 'to'
+
+Word  20:
+  Text: 'complete'
+
+Word  21:
+  Text: 'the'
+
+Word  22:
+  Text: 'algorithm'
+
+Word  23:
+  Text: 'for'
+
+Word  24:
+  Text: 'a'
+
+Word  25:
+  Text: 'given'
+
+Word  26:
+  Text: 'input'
+
+Word  27:
+  Text: 'is'
+
+Word  28:
+  Text: 'O(n^k)'
+
+Word  29:
+  Text: 'for'
+
+Word  30:
+  Text: 'some'
+
+Word  31:
+  Text: 'non'
+
+Word  32:
+  Text: '-'
+
+Word  33:
+  Text: 'negative'
+
+Word  34:
+  Text: 'integer'
+
+Word  35:
+  Text: 'k'
+
+Word  36:
+  Text: 'where'
+
+Word  37:
+  Text: 'n'
+
+Word  38:
+  Text: 'is'
+
+Word  39:
+  Text: 'complexity'
+
+Word  40:
+  Text: 'of'
+
+Word  41:
+  Text: 'the'
+
+Word  42:
+  Text: 'input'
+
+Word  43:
+  Text: '.'
+
+Word  44:
+  Text: 'ex'
+
+Word  45:
+  Text: ':'
+
+Word  46:
+  Text: 'Addition'
+
+Word  47:
+  Text: ','
+
+Word  48:
+  Text: 'subtraction'
+
+Word  49:
+  Text: 'Exponential'
+
+Word  50:
+  Text: 'Running'
+
+Word  51:
+  Text: 'time'
+
+Word  52:
+  Text: ':'
+
+Word  53:
+  Text: 'The'
+
+Word  54:
+  Text: 'set'
+
+Word  55:
+  Text: 'of'
+
+Word  56:
+  Text: 'problems'
+
+Word  57:
+  Text: 'which'
+
+Word  58:
+  Text: 'can'
+
+Word  59:
+  Text: 'be'
+
+Word  60:
+  Text: 'solved'
+
+Word  61:
+  Text: 'by'
+
+Word  62:
+  Text: 'an'
+
+Word  63:
+  Text: 'exponential'
+
+Word  64:
+  Text: 'time'
+
+Word  65:
+  Text: 'algorithms'
+
+Word  66:
+  Text: '.'
+
+Word  67:
+  Text: 'an'
+
+Word  68:
+  Text: 'algorithm'
+
+Word  69:
+  Text: 'is'
+
+Word  70:
+  Text: 'exponential'
+
+Word  71:
+  Text: 'time'
+
+Word  72:
+  Text: 'if'
+
+Word  73:
+  Text: 'T(n)'
+
+Word  74:
+  Text: 'is'
+
+Word  75:
+  Text: 'bounded'
+
+Word  76:
+  Text: 'by'
+
+Word  77:
+  Text: 'O(2^n)'
+
+Word  78:
+  Text: 'for'
+
+Word  79:
+  Text: 'some'
+
+Word  80:
+  Text: 'constant'
+
+Word  81:
+  Text: 'k'
+
+Word  82:
+  Text: 'Reduce'
+
+Word  83:
+  Text: ':'
+
+Word  84:
+  Text: 'problem'
+
+Word  85:
+  Text: 'reduction'
+
+Word  86:
+  Text: 'is'
+
+Word  87:
+  Text: 'an'
+
+Word  88:
+  Text: 'algorithm'
+
+Word  89:
+  Text: 'design'
+
+Word  90:
+  Text: 'technique'
+
+Word  91:
+  Text: 'that'
+
+Word  92:
+  Text: 'takes'
+
+Word  93:
+  Text: 'a'
+
+Word  94:
+  Text: 'complex'
+
+Word  95:
+  Text: 'problem'
+
+Word  96:
+  Text: 'and'
+
+Word  97:
+  Text: 'reduce'
+
+Word  98:
+  Text: 'it'
+
+Word  99:
+  Text: 'to'
+
+Word 100:
+  Text: 'a'
+
+Word 101:
+  Text: 'simpler'
+
+Word 102:
+  Text: 'one'
+
+Word 103:
+  Text: '.'
+
+Word 104:
+  Text: 'The'
+
+Word 105:
+  Text: 'solution'
+
+Word 106:
+  Text: 'of'
+
+Word 107:
+  Text: 'simpler'
+
+Word 108:
+  Text: 'problem'
+
+Word 109:
+  Text: 'is'
+
+Word 110:
+  Text: 'then'
+
+Word 111:
+  Text: 'transformed'
+
+Word 112:
+  Text: 'to'
+
+Word 113:
+  Text: 'solution'
+
+Word 114:
+  Text: 'of'
+
+Word 115:
+  Text: 'original'
+
+Word 116:
+  Text: 'problem'
+
+Word 117:
+  Text: '.'

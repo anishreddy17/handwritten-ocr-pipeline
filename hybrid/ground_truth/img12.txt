@@ -1,0 +1,432 @@
+
+Word   0:
+  Text: 'NP'
+
+Word   1:
+  Text: 'hard'
+
+Word   2:
+  Text: 'problem'
+
+Word   3:
+  Text: 'in'
+
+Word   4:
+  Text: 'graph'
+
+Word   5:
+  Text: 'theory'
+
+Word   6:
+  Text: 'Given'
+
+Word   7:
+  Text: 'an'
+
+Word   8:
+  Text: 'undirected'
+
+Word   9:
+  Text: 'graph'
+
+Word  10:
+  Text: 'G'
+
+Word  11:
+  Text: 'and'
+
+Word  12:
+  Text: 'an'
+
+Word  13:
+  Text: 'integer'
+
+Word  14:
+  Text: 'k'
+
+Word  15:
+  Text: ','
+
+Word  16:
+  Text: 'The'
+
+Word  17:
+  Text: 'problem'
+
+Word  18:
+  Text: 'is'
+
+Word  19:
+  Text: 'to'
+
+Word  20:
+  Text: 'determine'
+
+Word  21:
+  Text: 'whether'
+
+Word  22:
+  Text: 'there'
+
+Word  23:
+  Text: 'is'
+
+Word  24:
+  Text: 'a'
+
+Word  25:
+  Text: 'clique'
+
+Word  26:
+  Text: 'of'
+
+Word  27:
+  Text: 'size'
+
+Word  28:
+  Text: 'k'
+
+Word  29:
+  Text: 'in'
+
+Word  30:
+  Text: 'the'
+
+Word  31:
+  Text: 'graph'
+
+Word  32:
+  Text: 'G'
+
+Word  33:
+  Text: '.'
+
+Word  34:
+  Text: 'A'
+
+Word  35:
+  Text: 'clique'
+
+Word  36:
+  Text: 'is'
+
+Word  37:
+  Text: 'a'
+
+Word  38:
+  Text: 'subset'
+
+Word  39:
+  Text: 'of'
+
+Word  40:
+  Text: 'vertices'
+
+Word  41:
+  Text: 'in'
+
+Word  42:
+  Text: 'a'
+
+Word  43:
+  Text: 'graph'
+
+Word  44:
+  Text: 'such'
+
+Word  45:
+  Text: 'that'
+
+Word  46:
+  Text: 'every'
+
+Word  47:
+  Text: 'pair'
+
+Word  48:
+  Text: 'of'
+
+Word  49:
+  Text: 'distinct'
+
+Word  50:
+  Text: 'vertices'
+
+Word  51:
+  Text: 'in'
+
+Word  52:
+  Text: 'the'
+
+Word  53:
+  Text: 'subset'
+
+Word  54:
+  Text: 'is'
+
+Word  55:
+  Text: 'connected'
+
+Word  56:
+  Text: 'by'
+
+Word  57:
+  Text: 'an'
+
+Word  58:
+  Text: 'edge'
+
+Word  59:
+  Text: '.'
+
+Word  60:
+  Text: 'ex'
+
+Word  61:
+  Text: ':'
+
+Word  62:
+  Text: 'sub'
+
+Word  63:
+  Text: '-'
+
+Word  64:
+  Text: 'graph'
+
+Word  65:
+  Text: 'of'
+
+Word  66:
+  Text: 'a'
+
+Word  67:
+  Text: 'graph'
+
+Word  68:
+  Text: 'is'
+
+Word  69:
+  Text: 'complete'
+
+Word  70:
+  Text: 'so'
+
+Word  71:
+  Text: 'it'
+
+Word  72:
+  Text: 'is'
+
+Word  73:
+  Text: 'a'
+
+Word  74:
+  Text: 'clique'
+
+Word  75:
+  Text: '⇒'
+
+Word  76:
+  Text: 'finding'
+
+Word  77:
+  Text: 'whether'
+
+Word  78:
+  Text: 'the'
+
+Word  79:
+  Text: 'answer'
+
+Word  80:
+  Text: 'is'
+
+Word  81:
+  Text: 'True'
+
+Word  82:
+  Text: 'or'
+
+Word  83:
+  Text: 'false'
+
+Word  84:
+  Text: 'that'
+
+Word  85:
+  Text: 'is'
+
+Word  86:
+  Text: 'called'
+
+Word  87:
+  Text: 'decision'
+
+Word  88:
+  Text: 'problem'
+
+Word  89:
+  Text: '⇒'
+
+Word  90:
+  Text: 'To'
+
+Word  91:
+  Text: 'find'
+
+Word  92:
+  Text: 'max'
+
+Word  93:
+  Text: 'or'
+
+Word  94:
+  Text: 'min'
+
+Word  95:
+  Text: 'of'
+
+Word  96:
+  Text: 'graph'
+
+Word  97:
+  Text: 'is'
+
+Word  98:
+  Text: 'called'
+
+Word  99:
+  Text: 'optimisation'
+
+Word 100:
+  Text: 'problem'
+
+Word 101:
+  Text: 'CDP'
+
+Word 102:
+  Text: ':'
+
+Word 103:
+  Text: '['
+
+Word 104:
+  Text: 'clique'
+
+Word 105:
+  Text: 'Decision'
+
+Word 106:
+  Text: 'problem'
+
+Word 107:
+  Text: ']'
+
+Word 108:
+  Text: 'satisfyability'
+
+Word 109:
+  Text: '∝'
+
+Word 110:
+  Text: 'CDP'
+
+Word 111:
+  Text: 'x₁'
+
+Word 112:
+  Text: 'x₂'
+
+Word 113:
+  Text: 'x₃'
+
+Word 114:
+  Text: 'F'
+
+Word 115:
+  Text: '='
+
+Word 116:
+  Text: '('
+
+Word 117:
+  Text: 'x₁'
+
+Word 118:
+  Text: '∨'
+
+Word 119:
+  Text: 'x₂'
+
+Word 120:
+  Text: ')'
+
+Word 121:
+  Text: '∧'
+
+Word 122:
+  Text: '('
+
+Word 123:
+  Text: 'x̄'
+
+Word 124:
+  Text: '∨'
+
+Word 125:
+  Text: 'x₂'
+
+Word 126:
+  Text: ')'
+
+Word 127:
+  Text: '∧'
+
+Word 128:
+  Text: '('
+
+Word 129:
+  Text: 'x₁'
+
+Word 130:
+  Text: '∨'
+
+Word 131:
+  Text: 'y₃'
+
+Word 132:
+  Text: ')'
+
+Word 133:
+  Text: 'C₁'
+
+Word 134:
+  Text: 'C₂'
+
+Word 135:
+  Text: 'C₃'
+
+Word 136:
+  Text: 'F'
+
+Word 137:
+  Text: '='
+
+Word 138:
+  Text: 'k'
+
+Word 139:
+  Text: '∧'
+
+Word 140:
+  Text: 'Cᵢ'
+
+Word 141:
+  Text: 'i'
+
+Word 142:
+  Text: '='
+
+Word 143:
+  Text: '1'

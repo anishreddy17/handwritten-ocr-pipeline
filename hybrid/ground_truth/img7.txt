@@ -1,0 +1,495 @@
+
+Word   0:
+  Text: 'Name'
+
+Word   1:
+  Text: ':'
+
+Word   2:
+  Text: 'Rishitha'
+
+Word   3:
+  Text: 'Reddy'
+
+Word   4:
+  Text: 'ID'
+
+Word   5:
+  Text: ':'
+
+Word   6:
+  Text: '22W00104093'
+
+Word   7:
+  Text: 'class'
+
+Word   8:
+  Text: ':'
+
+Word   9:
+  Text: 'AI-ML[B]'
+
+Word  10:
+  Text: '1'
+
+Word  11:
+  Text: '.'
+
+Word  12:
+  Text: 'Difference'
+
+Word  13:
+  Text: 'between'
+
+Word  14:
+  Text: 'NP'
+
+Word  15:
+  Text: 'hard'
+
+Word  16:
+  Text: 'and'
+
+Word  17:
+  Text: 'NP'
+
+Word  18:
+  Text: 'complete'
+
+Word  19:
+  Text: 'problem'
+
+Word  20:
+  Text: '?'
+
+Word  21:
+  Text: 'NP'
+
+Word  22:
+  Text: 'problem'
+
+Word  23:
+  Text: ':'
+
+Word  24:
+  Text: 'The'
+
+Word  25:
+  Text: 'NP'
+
+Word  26:
+  Text: 'problems'
+
+Word  27:
+  Text: 'set'
+
+Word  28:
+  Text: 'of'
+
+Word  29:
+  Text: 'problems'
+
+Word  30:
+  Text: 'whose'
+
+Word  31:
+  Text: 'solutions'
+
+Word  32:
+  Text: 'are'
+
+Word  33:
+  Text: 'hard'
+
+Word  34:
+  Text: 'to'
+
+Word  35:
+  Text: 'find'
+
+Word  36:
+  Text: 'but'
+
+Word  37:
+  Text: 'easy'
+
+Word  38:
+  Text: 'to'
+
+Word  39:
+  Text: 'verify'
+
+Word  40:
+  Text: 'are'
+
+Word  41:
+  Text: 'solved'
+
+Word  42:
+  Text: 'by'
+
+Word  43:
+  Text: 'Non'
+
+Word  44:
+  Text: 'deterministic'
+
+Word  45:
+  Text: 'Machine'
+
+Word  46:
+  Text: 'in'
+
+Word  47:
+  Text: 'polynomial'
+
+Word  48:
+  Text: 'time'
+
+Word  49:
+  Text: '.'
+
+Word  50:
+  Text: 'NP'
+
+Word  51:
+  Text: 'hard'
+
+Word  52:
+  Text: 'problem'
+
+Word  53:
+  Text: ':'
+
+Word  54:
+  Text: 'A'
+
+Word  55:
+  Text: 'problem'
+
+Word  56:
+  Text: 'x'
+
+Word  57:
+  Text: 'is'
+
+Word  58:
+  Text: 'NP'
+
+Word  59:
+  Text: '-'
+
+Word  60:
+  Text: 'hard'
+
+Word  61:
+  Text: 'if'
+
+Word  62:
+  Text: 'there'
+
+Word  63:
+  Text: 'is'
+
+Word  64:
+  Text: 'an'
+
+Word  65:
+  Text: 'NP'
+
+Word  66:
+  Text: '-'
+
+Word  67:
+  Text: 'complete'
+
+Word  68:
+  Text: 'problem'
+
+Word  69:
+  Text: 'Y'
+
+Word  70:
+  Text: ','
+
+Word  71:
+  Text: 'such'
+
+Word  72:
+  Text: 'that'
+
+Word  73:
+  Text: 'Y'
+
+Word  74:
+  Text: 'is'
+
+Word  75:
+  Text: 'reducible'
+
+Word  76:
+  Text: 'to'
+
+Word  77:
+  Text: 'x'
+
+Word  78:
+  Text: 'in'
+
+Word  79:
+  Text: 'polynomial'
+
+Word  80:
+  Text: 'time'
+
+Word  81:
+  Text: '.'
+
+Word  82:
+  Text: 'NP'
+
+Word  83:
+  Text: 'hard'
+
+Word  84:
+  Text: 'problems'
+
+Word  85:
+  Text: 'are'
+
+Word  86:
+  Text: 'as'
+
+Word  87:
+  Text: 'hard'
+
+Word  88:
+  Text: 'as'
+
+Word  89:
+  Text: 'NP'
+
+Word  90:
+  Text: 'complete'
+
+Word  91:
+  Text: 'problems'
+
+Word  92:
+  Text: '.'
+
+Word  93:
+  Text: 'NP'
+
+Word  94:
+  Text: 'hard'
+
+Word  95:
+  Text: 'need'
+
+Word  96:
+  Text: 'not'
+
+Word  97:
+  Text: 'to'
+
+Word  98:
+  Text: 'be'
+
+Word  99:
+  Text: 'NP'
+
+Word 100:
+  Text: 'class'
+
+Word 101:
+  Text: '.'
+
+Word 102:
+  Text: 'Every'
+
+Word 103:
+  Text: 'problem'
+
+Word 104:
+  Text: 'of'
+
+Word 105:
+  Text: 'NP'
+
+Word 106:
+  Text: 'can'
+
+Word 107:
+  Text: 'be'
+
+Word 108:
+  Text: 'polynomial'
+
+Word 109:
+  Text: 'time'
+
+Word 110:
+  Text: 'reduced'
+
+Word 111:
+  Text: 'to'
+
+Word 112:
+  Text: 'it'
+
+Word 113:
+  Text: 'called'
+
+Word 114:
+  Text: 'as'
+
+Word 115:
+  Text: 'NP'
+
+Word 116:
+  Text: 'hard'
+
+Word 117:
+  Text: '.'
+
+Word 118:
+  Text: 'Example'
+
+Word 119:
+  Text: ':'
+
+Word 120:
+  Text: 'Hamilton'
+
+Word 121:
+  Text: 'cycle'
+
+Word 122:
+  Text: ','
+
+Word 123:
+  Text: 'optimisation'
+
+Word 124:
+  Text: 'problem'
+
+Word 125:
+  Text: '.'
+
+Word 126:
+  Text: 'NP'
+
+Word 127:
+  Text: 'complete'
+
+Word 128:
+  Text: 'problem'
+
+Word 129:
+  Text: ':'
+
+Word 130:
+  Text: 'A'
+
+Word 131:
+  Text: 'problem'
+
+Word 132:
+  Text: 'is'
+
+Word 133:
+  Text: 'NP'
+
+Word 134:
+  Text: 'complete'
+
+Word 135:
+  Text: 'when'
+
+Word 136:
+  Text: 'it'
+
+Word 137:
+  Text: 'is'
+
+Word 138:
+  Text: 'both'
+
+Word 139:
+  Text: 'NP'
+
+Word 140:
+  Text: 'and'
+
+Word 141:
+  Text: 'NP'
+
+Word 142:
+  Text: 'hard'
+
+Word 143:
+  Text: 'combines'
+
+Word 144:
+  Text: 'together'
+
+Word 145:
+  Text: '.'
+
+Word 146:
+  Text: 'this'
+
+Word 147:
+  Text: 'means'
+
+Word 148:
+  Text: 'NP'
+
+Word 149:
+  Text: 'complete'
+
+Word 150:
+  Text: 'problems'
+
+Word 151:
+  Text: 'can'
+
+Word 152:
+  Text: 'be'
+
+Word 153:
+  Text: 'verified'
+
+Word 154:
+  Text: 'in'
+
+Word 155:
+  Text: 'polynomial'
+
+Word 156:
+  Text: 'time'
+
+Word 157:
+  Text: '.'
+
+Word 158:
+  Text: 'Example'
+
+Word 159:
+  Text: ':'
+
+Word 160:
+  Text: 'Decision'
+
+Word 161:
+  Text: 'problems'
+
+Word 162:
+  Text: 'Regular'
+
+Word 163:
+  Text: 'graphs'
+
+Word 164:
+  Text: '.'

@@ -1,0 +1,504 @@
+
+Word   0:
+  Text: 'Difference'
+
+Word   1:
+  Text: 'between'
+
+Word   2:
+  Text: 'NP'
+
+Word   3:
+  Text: 'hard'
+
+Word   4:
+  Text: '/'
+
+Word   5:
+  Text: 'NP'
+
+Word   6:
+  Text: 'complete'
+
+Word   7:
+  Text: '?'
+
+Word   8:
+  Text: 'NP-Hard'
+
+Word   9:
+  Text: 'NP'
+
+Word  10:
+  Text: 'complete'
+
+Word  11:
+  Text: '1'
+
+Word  12:
+  Text: '.'
+
+Word  13:
+  Text: 'To'
+
+Word  14:
+  Text: 'solve'
+
+Word  15:
+  Text: 'a'
+
+Word  16:
+  Text: 'problem'
+
+Word  17:
+  Text: ','
+
+Word  18:
+  Text: 'it'
+
+Word  19:
+  Text: 'do'
+
+Word  20:
+  Text: 'not'
+
+Word  21:
+  Text: 'have'
+
+Word  22:
+  Text: 'to'
+
+Word  23:
+  Text: 'be'
+
+Word  24:
+  Text: 'in'
+
+Word  25:
+  Text: 'NP'
+
+Word  26:
+  Text: 'It'
+
+Word  27:
+  Text: 'must'
+
+Word  28:
+  Text: 'be'
+
+Word  29:
+  Text: 'both'
+
+Word  30:
+  Text: 'NP'
+
+Word  31:
+  Text: 'and'
+
+Word  32:
+  Text: 'NP'
+
+Word  33:
+  Text: 'hard'
+
+Word  34:
+  Text: 'problems'
+
+Word  35:
+  Text: '2'
+
+Word  36:
+  Text: '.'
+
+Word  37:
+  Text: 'Time'
+
+Word  38:
+  Text: 'is'
+
+Word  39:
+  Text: 'unknown'
+
+Word  40:
+  Text: 'in'
+
+Word  41:
+  Text: 'NP'
+
+Word  42:
+  Text: 'hard'
+
+Word  43:
+  Text: 'Time'
+
+Word  44:
+  Text: 'is'
+
+Word  45:
+  Text: 'known'
+
+Word  46:
+  Text: 'as'
+
+Word  47:
+  Text: 'it'
+
+Word  48:
+  Text: 'is'
+
+Word  49:
+  Text: 'fixed'
+
+Word  50:
+  Text: 'in'
+
+Word  51:
+  Text: 'NP'
+
+Word  52:
+  Text: '-'
+
+Word  53:
+  Text: 'Hard'
+
+Word  54:
+  Text: '.'
+
+Word  55:
+  Text: '3'
+
+Word  56:
+  Text: '.'
+
+Word  57:
+  Text: 'NP'
+
+Word  58:
+  Text: 'hard'
+
+Word  59:
+  Text: 'is'
+
+Word  60:
+  Text: 'not'
+
+Word  61:
+  Text: 'a'
+
+Word  62:
+  Text: 'decision'
+
+Word  63:
+  Text: 'problem'
+
+Word  64:
+  Text: '3'
+
+Word  65:
+  Text: '.'
+
+Word  66:
+  Text: 'NP'
+
+Word  67:
+  Text: 'complete'
+
+Word  68:
+  Text: 'is'
+
+Word  69:
+  Text: 'exclusively'
+
+Word  70:
+  Text: 'a'
+
+Word  71:
+  Text: 'decision'
+
+Word  72:
+  Text: 'problem'
+
+Word  73:
+  Text: '.'
+
+Word  74:
+  Text: '4'
+
+Word  75:
+  Text: '.'
+
+Word  76:
+  Text: 'Not'
+
+Word  77:
+  Text: 'all'
+
+Word  78:
+  Text: 'NP'
+
+Word  79:
+  Text: 'hard'
+
+Word  80:
+  Text: 'problems'
+
+Word  81:
+  Text: 'are'
+
+Word  82:
+  Text: 'NP'
+
+Word  83:
+  Text: 'complete'
+
+Word  84:
+  Text: '.'
+
+Word  85:
+  Text: '4'
+
+Word  86:
+  Text: '.'
+
+Word  87:
+  Text: 'All'
+
+Word  88:
+  Text: 'NP'
+
+Word  89:
+  Text: 'complete'
+
+Word  90:
+  Text: 'problems'
+
+Word  91:
+  Text: 'are'
+
+Word  92:
+  Text: 'NP'
+
+Word  93:
+  Text: 'hard'
+
+Word  94:
+  Text: '5'
+
+Word  95:
+  Text: '.'
+
+Word  96:
+  Text: 'It'
+
+Word  97:
+  Text: 'is'
+
+Word  98:
+  Text: 'optimisation'
+
+Word  99:
+  Text: 'problem'
+
+Word 100:
+  Text: 'used'
+
+Word 101:
+  Text: '5'
+
+Word 102:
+  Text: '.'
+
+Word 103:
+  Text: 'Decision'
+
+Word 104:
+  Text: 'problem'
+
+Word 105:
+  Text: 'used'
+
+Word 106:
+  Text: '6'
+
+Word 107:
+  Text: '.'
+
+Word 108:
+  Text: 'ex'
+
+Word 109:
+  Text: ':'
+
+Word 110:
+  Text: 'Halting'
+
+Word 111:
+  Text: 'problem'
+
+Word 112:
+  Text: '6'
+
+Word 113:
+  Text: '.'
+
+Word 114:
+  Text: 'ex'
+
+Word 115:
+  Text: ':'
+
+Word 116:
+  Text: 'Hamiltonian'
+
+Word 117:
+  Text: 'cycle'
+
+Word 118:
+  Text: '.'
+
+Word 119:
+  Text: '2'
+
+Word 120:
+  Text: '.'
+
+Word 121:
+  Text: 'Explain'
+
+Word 122:
+  Text: 'briefly'
+
+Word 123:
+  Text: 'NP'
+
+Word 124:
+  Text: '-'
+
+Word 125:
+  Text: 'Hard'
+
+Word 126:
+  Text: 'graph'
+
+Word 127:
+  Text: 'problem'
+
+Word 128:
+  Text: '-'
+
+Word 129:
+  Text: 'clique'
+
+Word 130:
+  Text: 'Decision'
+
+Word 131:
+  Text: 'problem'
+
+Word 132:
+  Text: '?'
+
+Word 133:
+  Text: 'clique'
+
+Word 134:
+  Text: ':'
+
+Word 135:
+  Text: 'In'
+
+Word 136:
+  Text: 'clique'
+
+Word 137:
+  Text: ','
+
+Word 138:
+  Text: 'every'
+
+Word 139:
+  Text: 'vertex'
+
+Word 140:
+  Text: 'is'
+
+Word 141:
+  Text: 'directly'
+
+Word 142:
+  Text: 'connected'
+
+Word 143:
+  Text: 'to'
+
+Word 144:
+  Text: 'another'
+
+Word 145:
+  Text: 'vertex'
+
+Word 146:
+  Text: ','
+
+Word 147:
+  Text: 'and'
+
+Word 148:
+  Text: 'the'
+
+Word 149:
+  Text: 'number'
+
+Word 150:
+  Text: 'of'
+
+Word 151:
+  Text: 'vertices'
+
+Word 152:
+  Text: 'in'
+
+Word 153:
+  Text: 'clique'
+
+Word 154:
+  Text: 'represents'
+
+Word 155:
+  Text: 'the'
+
+Word 156:
+  Text: 'size'
+
+Word 157:
+  Text: 'of'
+
+Word 158:
+  Text: 'clique'
+
+Word 159:
+  Text: '.'
+
+Word 160:
+  Text: 'The'
+
+Word 161:
+  Text: 'clique'
+
+Word 162:
+  Text: 'decision'
+
+Word 163:
+  Text: 'problem'
+
+Word 164:
+  Text: 'is'
+
+Word 165:
+  Text: 'a'
+
+Word 166:
+  Text: 'well'
+
+Word 167:
+  Text: 'known'

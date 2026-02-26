@@ -1,0 +1,568 @@
+
+Word   0:
+  Text: 'accuracy'
+
+Word   1:
+  Text: 'classification'
+
+Word   2:
+  Text: 'score'
+
+Word   3:
+  Text: ':'
+
+Word   4:
+  Text: 'This'
+
+Word   5:
+  Text: 'function'
+
+Word   6:
+  Text: 'computes'
+
+Word   7:
+  Text: 'subset'
+
+Word   8:
+  Text: 'accuracy'
+
+Word   9:
+  Text: ':'
+
+Word  10:
+  Text: 'The'
+
+Word  11:
+  Text: 'set'
+
+Word  12:
+  Text: 'of'
+
+Word  13:
+  Text: 'labels'
+
+Word  14:
+  Text: 'predicted'
+
+Word  15:
+  Text: 'for'
+
+Word  16:
+  Text: 'sample'
+
+Word  17:
+  Text: 'must'
+
+Word  18:
+  Text: 'be'
+
+Word  19:
+  Text: 'a'
+
+Word  20:
+  Text: 'exact'
+
+Word  21:
+  Text: 'match'
+
+Word  22:
+  Text: 'the'
+
+Word  23:
+  Text: 'corresponding'
+
+Word  24:
+  Text: 'set'
+
+Word  25:
+  Text: 'of'
+
+Word  26:
+  Text: 'labels'
+
+Word  27:
+  Text: 'in'
+
+Word  28:
+  Text: 'y_true'
+
+Word  29:
+  Text: '(viii)'
+
+Word  30:
+  Text: 'Sklearn'
+
+Word  31:
+  Text: '.'
+
+Word  32:
+  Text: 'ensemble'
+
+Word  33:
+  Text: ':'
+
+Word  34:
+  Text: 'ensemble'
+
+Word  35:
+  Text: 'means'
+
+Word  36:
+  Text: 'a'
+
+Word  37:
+  Text: 'group'
+
+Word  38:
+  Text: 'of'
+
+Word  39:
+  Text: 'elements'
+
+Word  40:
+  Text: 'viewed'
+
+Word  41:
+  Text: 'as'
+
+Word  42:
+  Text: 'a'
+
+Word  43:
+  Text: 'whole'
+
+Word  44:
+  Text: '.'
+
+Word  45:
+  Text: 'It'
+
+Word  46:
+  Text: 'creates'
+
+Word  47:
+  Text: 'multiple'
+
+Word  48:
+  Text: 'models'
+
+Word  49:
+  Text: 'and'
+
+Word  50:
+  Text: 'combines'
+
+Word  51:
+  Text: 'them'
+
+Word  52:
+  Text: 'to'
+
+Word  53:
+  Text: 'solve'
+
+Word  54:
+  Text: 'it'
+
+Word  55:
+  Text: 'It'
+
+Word  56:
+  Text: 'improves'
+
+Word  57:
+  Text: 'robustness'
+
+Word  58:
+  Text: '/'
+
+Word  59:
+  Text: 'generalizability'
+
+Word  60:
+  Text: 'Randomforest'
+
+Word  61:
+  Text: 'classifier'
+
+Word  62:
+  Text: ':'
+
+Word  63:
+  Text: 'It'
+
+Word  64:
+  Text: 'is'
+
+Word  65:
+  Text: 'a'
+
+Word  66:
+  Text: 'meta'
+
+Word  67:
+  Text: 'estimator'
+
+Word  68:
+  Text: 'that'
+
+Word  69:
+  Text: 'fits'
+
+Word  70:
+  Text: 'a'
+
+Word  71:
+  Text: 'number'
+
+Word  72:
+  Text: 'of'
+
+Word  73:
+  Text: 'decision'
+
+Word  74:
+  Text: 'tree'
+
+Word  75:
+  Text: 'classifiers'
+
+Word  76:
+  Text: 'on'
+
+Word  77:
+  Text: 'various'
+
+Word  78:
+  Text: 'sub'
+
+Word  79:
+  Text: '-'
+
+Word  80:
+  Text: 'samples'
+
+Word  81:
+  Text: 'and'
+
+Word  82:
+  Text: 'uses'
+
+Word  83:
+  Text: 'averaging'
+
+Word  84:
+  Text: 'to'
+
+Word  85:
+  Text: 'improve'
+
+Word  86:
+  Text: 'predictive'
+
+Word  87:
+  Text: 'accuracy'
+
+Word  88:
+  Text: '.'
+
+Word  89:
+  Text: '4'
+
+Word  90:
+  Text: '.'
+
+Word  91:
+  Text: 'Re'
+
+Word  92:
+  Text: ':'
+
+Word  93:
+  Text: 'It'
+
+Word  94:
+  Text: 'is'
+
+Word  95:
+  Text: 'used'
+
+Word  96:
+  Text: 'to'
+
+Word  97:
+  Text: 'work'
+
+Word  98:
+  Text: 'with'
+
+Word  99:
+  Text: 'RegEx'
+
+Word 100:
+  Text: 'It'
+
+Word 101:
+  Text: 'can'
+
+Word 102:
+  Text: 'detect'
+
+Word 103:
+  Text: 'the'
+
+Word 104:
+  Text: 'presence'
+
+Word 105:
+  Text: 'or'
+
+Word 106:
+  Text: 'absence'
+
+Word 107:
+  Text: 'of'
+
+Word 108:
+  Text: 'a'
+
+Word 109:
+  Text: 'text'
+
+Word 110:
+  Text: 'by'
+
+Word 111:
+  Text: 'matching'
+
+Word 112:
+  Text: 'it'
+
+Word 113:
+  Text: 'with'
+
+Word 114:
+  Text: 'a'
+
+Word 115:
+  Text: 'particular'
+
+Word 116:
+  Text: 'pattern'
+
+Word 117:
+  Text: '.'
+
+Word 118:
+  Text: 'Tfidfvectorizer'
+
+Word 119:
+  Text: ':'
+
+Word 120:
+  Text: 'uses'
+
+Word 121:
+  Text: 'an'
+
+Word 122:
+  Text: 'in'
+
+Word 123:
+  Text: '-'
+
+Word 124:
+  Text: 'memory'
+
+Word 125:
+  Text: 'vocabulary'
+
+Word 126:
+  Text: 'to'
+
+Word 127:
+  Text: 'map'
+
+Word 128:
+  Text: 'the'
+
+Word 129:
+  Text: 'most'
+
+Word 130:
+  Text: 'frequent'
+
+Word 131:
+  Text: 'words'
+
+Word 132:
+  Text: 'to'
+
+Word 133:
+  Text: 'feature'
+
+Word 134:
+  Text: 'indices'
+
+Word 135:
+  Text: 'and'
+
+Word 136:
+  Text: 'hence'
+
+Word 137:
+  Text: 'compute'
+
+Word 138:
+  Text: 'a'
+
+Word 139:
+  Text: 'word'
+
+Word 140:
+  Text: 'occurrence'
+
+Word 141:
+  Text: 'Cosine'
+
+Word 142:
+  Text: 'similarity'
+
+Word 143:
+  Text: ':'
+
+Word 144:
+  Text: 'It'
+
+Word 145:
+  Text: 'is'
+
+Word 146:
+  Text: 'a'
+
+Word 147:
+  Text: 'method'
+
+Word 148:
+  Text: 'of'
+
+Word 149:
+  Text: 'calculating'
+
+Word 150:
+  Text: 'the'
+
+Word 151:
+  Text: 'similarity'
+
+Word 152:
+  Text: 'of'
+
+Word 153:
+  Text: 'two'
+
+Word 154:
+  Text: 'vectors'
+
+Word 155:
+  Text: 'by'
+
+Word 156:
+  Text: 'taking'
+
+Word 157:
+  Text: 'the'
+
+Word 158:
+  Text: 'dot'
+
+Word 159:
+  Text: 'product'
+
+Word 160:
+  Text: 'and'
+
+Word 161:
+  Text: 'dividing'
+
+Word 162:
+  Text: 'it'
+
+Word 163:
+  Text: 'by'
+
+Word 164:
+  Text: 'magnitudes'
+
+Word 165:
+  Text: 'of'
+
+Word 166:
+  Text: 'each'
+
+Word 167:
+  Text: 'vector'
+
+Word 168:
+  Text: '.'
+
+Word 169:
+  Text: '5'
+
+Word 170:
+  Text: '.'
+
+Word 171:
+  Text: 'Random'
+
+Word 172:
+  Text: ':'
+
+Word 173:
+  Text: 'which'
+
+Word 174:
+  Text: 'is'
+
+Word 175:
+  Text: 'used'
+
+Word 176:
+  Text: 'to'
+
+Word 177:
+  Text: 'generate'
+
+Word 178:
+  Text: ':'
+
+Word 179:
+  Text: 'random'
+
+Word 180:
+  Text: 'float'
+
+Word 181:
+  Text: 'numbers'
+
+Word 182:
+  Text: 'from'
+
+Word 183:
+  Text: '0.0'
+
+Word 184:
+  Text: 'to'
+
+Word 185:
+  Text: '1.0'
+
+Word 186:
+  Text: 'These'
+
+Word 187:
+  Text: 'are'
+
+
+
+

@@ -1,0 +1,516 @@
+
+Word   0:
+  Text: '3(i)'
+
+Word   1:
+  Text: 'Matplotlib'
+
+Word   2:
+  Text: 'pyplot'
+
+Word   3:
+  Text: ':'
+
+Word   4:
+  Text: 'It'
+
+Word   5:
+  Text: 'is'
+
+Word   6:
+  Text: 'a'
+
+Word   7:
+  Text: 'collection'
+
+Word   8:
+  Text: 'of'
+
+Word   9:
+  Text: 'command'
+
+Word  10:
+  Text: 'style'
+
+Word  11:
+  Text: 'function'
+
+Word  12:
+  Text: 'that'
+
+Word  13:
+  Text: 'make'
+
+Word  14:
+  Text: 'matplotlib'
+
+Word  15:
+  Text: 'work'
+
+Word  16:
+  Text: 'similar'
+
+Word  17:
+  Text: 'to'
+
+Word  18:
+  Text: 'MATLAB'
+
+Word  19:
+  Text: '(ii)'
+
+Word  20:
+  Text: 'Sklearn'
+
+Word  21:
+  Text: 'naive'
+
+Word  22:
+  Text: '-'
+
+Word  23:
+  Text: 'baye'
+
+Word  24:
+  Text: "'"
+
+Word  25:
+  Text: 's'
+
+Word  26:
+  Text: ':'
+
+Word  27:
+  Text: 'These'
+
+Word  28:
+  Text: 'are'
+
+Word  29:
+  Text: 'Naive'
+
+Word  30:
+  Text: 'baye'
+
+Word  31:
+  Text: "'s"
+
+Word  32:
+  Text: 'classifiers'
+
+Word  33:
+  Text: 'are'
+
+Word  34:
+  Text: 'probabilistic'
+
+Word  35:
+  Text: 'models'
+
+Word  36:
+  Text: 'on'
+
+Word  37:
+  Text: 'baye'
+
+Word  38:
+  Text: "'s"
+
+Word  39:
+  Text: 'theorem'
+
+Word  40:
+  Text: 'They'
+
+Word  41:
+  Text: 'are'
+
+Word  42:
+  Text: 'particularly'
+
+Word  43:
+  Text: 'useful'
+
+Word  44:
+  Text: 'for'
+
+Word  45:
+  Text: 'text'
+
+Word  46:
+  Text: 'classification'
+
+Word  47:
+  Text: 'and'
+
+Word  48:
+  Text: 'other'
+
+Word  49:
+  Text: 'applications'
+
+Word  50:
+  Text: 'handles'
+
+Word  51:
+  Text: 'data'
+
+Word  52:
+  Text: 'using'
+
+Word  53:
+  Text: 'pandas'
+
+Word  54:
+  Text: '(iv)a'
+
+Word  55:
+  Text: 'GaussianNB'
+
+Word  56:
+  Text: ':'
+
+Word  57:
+  Text: 'It'
+
+Word  58:
+  Text: 'is'
+
+Word  59:
+  Text: 'a'
+
+Word  60:
+  Text: 'class'
+
+Word  61:
+  Text: 'used'
+
+Word  62:
+  Text: 'to'
+
+Word  63:
+  Text: 'initialize'
+
+Word  64:
+  Text: 'and'
+
+Word  65:
+  Text: 'train'
+
+Word  66:
+  Text: 'the'
+
+Word  67:
+  Text: 'model'
+
+Word  68:
+  Text: '.'
+
+Word  69:
+  Text: '(iv)B'
+
+Word  70:
+  Text: 'Metrices'
+
+Word  71:
+  Text: ':'
+
+Word  72:
+  Text: 'These'
+
+Word  73:
+  Text: 'are'
+
+Word  74:
+  Text: 'demonstrated'
+
+Word  75:
+  Text: 'for'
+
+Word  76:
+  Text: 'both'
+
+Word  77:
+  Text: 'classification'
+
+Word  78:
+  Text: 'and'
+
+Word  79:
+  Text: 'regression'
+
+Word  80:
+  Text: 'type'
+
+Word  81:
+  Text: 'ML'
+
+Word  82:
+  Text: 'problems'
+
+Word  83:
+  Text: '.'
+
+Word  84:
+  Text: '(v)'
+
+Word  85:
+  Text: 'Sklearn'
+
+Word  86:
+  Text: 'optinear'
+
+Word  87:
+  Text: '-'
+
+Word  88:
+  Text: 'models'
+
+Word  89:
+  Text: ':'
+
+Word  90:
+  Text: 'a'
+
+Word  91:
+  Text: 'set'
+
+Word  92:
+  Text: 'of'
+
+Word  93:
+  Text: 'methods'
+
+Word  94:
+  Text: 'intended'
+
+Word  95:
+  Text: 'for'
+
+Word  96:
+  Text: 'regression'
+
+Word  97:
+  Text: 'in'
+
+Word  98:
+  Text: 'which'
+
+Word  99:
+  Text: 'the'
+
+Word 100:
+  Text: 'target'
+
+Word 101:
+  Text: 'value'
+
+Word 102:
+  Text: 'is'
+
+Word 103:
+  Text: 'expected'
+
+Word 104:
+  Text: 'to'
+
+Word 105:
+  Text: 'be'
+
+Word 106:
+  Text: 'linear'
+
+Word 107:
+  Text: 'combination'
+
+Word 108:
+  Text: '.'
+
+Word 109:
+  Text: '(vi)'
+
+Word 110:
+  Text: 'Sklearn'
+
+Word 111:
+  Text: 'metrics'
+
+Word 112:
+  Text: ':'
+
+Word 113:
+  Text: 'module'
+
+Word 114:
+  Text: 'implement'
+
+Word 115:
+  Text: 'functions'
+
+Word 116:
+  Text: 'assessing'
+
+Word 117:
+  Text: 'prediction'
+
+Word 118:
+  Text: 'error'
+
+Word 119:
+  Text: 'for'
+
+Word 120:
+  Text: 'specific'
+
+Word 121:
+  Text: 'purpose'
+
+Word 122:
+  Text: '.'
+
+Word 123:
+  Text: '(viii)'
+
+Word 124:
+  Text: 'Sklearn'
+
+Word 125:
+  Text: '.'
+
+Word 126:
+  Text: 'SVM'
+
+Word 127:
+  Text: ':'
+
+Word 128:
+  Text: 'They'
+
+Word 129:
+  Text: 'are'
+
+Word 130:
+  Text: 'used'
+
+Word 131:
+  Text: 'because'
+
+Word 132:
+  Text: 'they'
+
+Word 133:
+  Text: 'support'
+
+Word 134:
+  Text: 'both'
+
+Word 135:
+  Text: 'dense'
+
+Word 136:
+  Text: 'and'
+
+Word 137:
+  Text: 'sparse'
+
+Word 138:
+  Text: 'sample'
+
+Word 139:
+  Text: 'vectors'
+
+Word 140:
+  Text: 'as'
+
+Word 141:
+  Text: 'input'
+
+Word 142:
+  Text: '.'
+
+Word 143:
+  Text: '(vii)a'
+
+Word 144:
+  Text: 'SVC'
+
+Word 145:
+  Text: ':'
+
+Word 146:
+  Text: 'support'
+
+Word 147:
+  Text: 'vector'
+
+Word 148:
+  Text: 'classification'
+
+Word 149:
+  Text: '.'
+
+Word 150:
+  Text: 'The'
+
+Word 151:
+  Text: 'fit'
+
+Word 152:
+  Text: 'time'
+
+Word 153:
+  Text: 'scale'
+
+Word 154:
+  Text: 'atleast'
+
+Word 155:
+  Text: 'quadratic'
+
+Word 156:
+  Text: 'with'
+
+Word 157:
+  Text: 'the'
+
+Word 158:
+  Text: 'number'
+
+Word 159:
+  Text: 'of'
+
+Word 160:
+  Text: 'samples'
+
+Word 161:
+  Text: 'and'
+
+Word 162:
+  Text: 'maybe'
+
+Word 163:
+  Text: 'impractical'
+
+Word 164:
+  Text: '.'
+
+Word 165:
+  Text: 'The'
+
+Word 166:
+  Text: 'implementation'
+
+Word 167:
+  Text: 'is'
+
+Word 168:
+  Text: 'based'
+
+Word 169:
+  Text: 'on'
+
+Word 170:
+  Text: 'libsum'
+
+Word 171:
+  Text: '.'
