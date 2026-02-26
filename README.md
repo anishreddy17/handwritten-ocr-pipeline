@@ -1,337 +1,157 @@
-# CRNN Handwritten OCR System
+# Handwritten OCR System (PaddleOCR)
 
-A complete Convolutional Recurrent Neural Network (CRNN) implementation for handwritten text recognition using the IAM dataset.
+A handwritten text recognition pipeline built on **PaddleOCR**, fine-tuned on handwritten images, wrapped in an 8-step processing pipeline with an interactive Streamlit UI.
 
 ## Project Overview
 
-This project implements a state-of-the-art OCR system that can recognize handwritten English text from images. The model uses:
-- **CNN layers** for visual feature extraction
-- **Bidirectional LSTM layers** for sequence modeling
-- **CTC loss** for training without character-level alignment
+This project recognizes handwritten English text from images using PaddleOCR as the core OCR engine, fine-tuned to handle the variability of handwritten input. The pipeline covers everything from physical image quality checks through to spell correction, context verification, and output quality gating.
 
-## Dataset
+## OCR Engine: PaddleOCR
 
-- **Source:** IAM Handwriting Database via HuggingFace (`Teklia/IAM-line`)
-- **Total Samples:** 10,373 text line images
-  - Training: 6,482 samples
-  - Validation: 976 samples
-  - Testing: 2,915 samples
-- **Vocabulary:** 79 unique characters + CTC blank token = 80 classes
+**PaddleOCR** (from Baidu's PaddlePaddle framework) is a production-grade OCR toolkit. The version used here is fine-tuned on handwritten image datasets to improve accuracy on cursive and printed handwriting.
 
-## Model Architecture
+### PaddleOCR Architecture
 
-**Total Parameters:** 4,713,744 (~18 MB)
+PaddleOCR (PP-OCRv4) is a three-stage pipeline:
 
-### CNN Feature Extraction
+#### 1. Text Detection — DB++ (Differentiable Binarization++)
 ```
-Block 1: Conv2D(32) + MaxPool(2,2)      →    320 params
-Block 2: Conv2D(64) + MaxPool(2,2)      → 18,496 params
-Block 3: Conv2D(128) + BatchNorm        → 74,368 params
-Block 4: Conv2D(128) + MaxPool(2,1)     → 147,584 params  (height-only pooling)
-Block 5: Conv2D(256) + BatchNorm        → 296,192 params
-Block 6: Conv2D(256) + MaxPool(2,1)     → 590,080 params  (height-only pooling)
-Block 7: Conv2D(512) + BatchNorm        → 1,182,208 params
+Input image
+  → Feature Pyramid Network (FPN) backbone
+  → Probability map (per-pixel text likelihood)
+  → Differentiable Binarization threshold map
+  → Binary text mask → polygon bounding boxes
 ```
+- Segmentation-based detector; outputs arbitrary-shaped (quadrilateral) bounding boxes
+- Handles rotated, curved, and densely packed text regions
+- Used here in **word-level mode** (`return_word_box=True`) — each word gets its own bounding box
 
-### RNN Sequence Modeling
-```
-Reshape + Dense(64) + Dropout(0.2)      → 131,136 params
-Bidirectional LSTM 1 (256 units)        → 657,408 params
-Bidirectional LSTM 2 (256 units)        → 1,574,912 params
-Dense(80) with softmax                  → 41,040 params
-```
+#### 2. Text Line Orientation Classifier
+- Lightweight CNN that detects 0°/180° rotation of each detected text region
+- Enabled via `use_textline_orientation=True`
 
-### Key Design Features
-- **Variable Width Input:** Handles images of any width dynamically
-- **Height-Only Pooling:** Preserves horizontal resolution for text sequences
-- **Bidirectional LSTM:** Captures context from both directions
-- **CTC Loss:** No need for character-level alignment labels
+#### 3. Text Recognition — SVTR-LCNet (Scene Text Vision Transformer)
+```
+Cropped word image (variable width, fixed height)
+  → LCNet CNN backbone (lightweight feature extraction)
+  → SVTR Transformer encoder (global + local attention)
+  → CTC head → character sequence
+```
+- Handles variable-width input natively
+- CTC (Connectionist Temporal Classification) loss — no character-level alignment needed
+- Fine-tuned on handwritten data for improved accuracy on irregular letterforms
+
+### Key Design Choices for Handwriting
+- **Word-level bounding boxes** rather than line-level, giving finer spatial control
+- **Confidence score filtering** (threshold: 0.60) — low-confidence tokens are discarded
+- **English character filtering** — non-alphabet detections are excluded
+- **5px padding** on each word crop to preserve stroke edges
+
+## 8-Step Pipeline
+
+| Step | File | Responsibility |
+|------|------|---------------|
+| 1 | `step_01_physical_prep.py` | Blur / glare detection |
+| 2 | `step_02_preprocessing.py` | Denoise, deskew, binarise, CLAHE |
+| 3 | `step_03_ocr.py` | PaddleOCR inference + confidence filtering |
+| 4 | `step_04_language_id.py` | Language identification |
+| 5 | `step_05_spell_correction.py` | Spell correction (Claude vision or Ollama) |
+| 6 | `step_06_context_verification.py` | Contextual consistency check |
+| 7 | `step_07_formatting_layout.py` | Layout / line reconstruction |
+| 8 | `step_08_quality_check.py` | CER / WER gating |
 
 ## Project Structure
 
 ```
-ocr_project/
-├── config.py                   # Hyperparameters and settings
-├── dataset_loader.py           # Dataset loading and preprocessing
-├── data_generator.py           # Batch generation with padding
-├── model.py                    # CRNN architecture
-├── utils.py                    # Helper functions and metrics
-├── training.py                 # Training pipeline
-├── evaluation.py               # Model evaluation
-├── inference.py                # Single image prediction
-├── test_dataset.py             # Dataset verification
-├── test_model.py               # Model verification
-├── test_training.py            # Training pipeline test
-├── requirements.txt            # Dependencies
-├── data/                       # Cached dataset (auto-generated)
-├── models/                     # Saved models
-├── logs/                       # Training logs
-└── outputs/                    # Results and visualizations
+ocr/
+├── public/
+│   ├── hybrid/
+│   │   ├── streamlit_app.py        # Main Streamlit UI
+│   │   ├── only_paddle.py          # PaddleOCR word-detection class
+│   │   └── ground_truth/           # Reference transcriptions for eval
+│   ├── step_01_physical_prep.py
+│   ├── step_02_preprocessing.py
+│   ├── step_03_ocr.py
+│   ├── step_04_language_id.py
+│   ├── step_05_spell_correction.py
+│   ├── step_06_context_verification.py
+│   ├── step_07_formatting_layout.py
+│   ├── step_08_quality_check.py
+│   ├── pipeline.py                 # Orchestrates all 8 steps
+│   └── requirements.txt
 ```
 
 ## Installation
 
-1. Clone the repository or download the files
-
-2. Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-**Requirements:**
-- tensorflow >= 2.16.0
-- datasets >= 2.14.0
-- pillow >= 10.0.0
-- numpy >= 1.24.0
-- matplotlib >= 3.7.0
-- opencv-python >= 4.8.0
-- python-Levenshtein >= 0.21.0
+**Key dependencies:**
+- `paddlepaddle` / `paddleocr >= 2.7`
+- `opencv-python >= 4.8.0`
+- `streamlit`
+- `anthropic` (for Claude vision spell correction)
+- `numpy`, `pillow`, `matplotlib`
 
 ## Usage
 
-### 1. Verify Dataset Setup
+### Run the Streamlit UI
 
 ```bash
-python test_dataset.py
+streamlit run hybrid/streamlit_app.py
 ```
 
-This will:
-- Load the IAM dataset from HuggingFace
-- Build character mappings
-- Test preprocessing on sample images
-- Save visualizations to `outputs/`
+The UI lets you:
+- Upload a handwritten image
+- Toggle image preprocessing
+- Choose between PaddleOCR raw output or Claude vision raw OCR
+- Run LLM-based spell correction (Claude vision or Ollama)
+- View side-by-side raw vs corrected text
 
-### 2. Verify Model Architecture
+### Run the Full Pipeline
 
 ```bash
-python test_model.py
+python pipeline.py
 ```
 
-This will:
-- Build the CRNN model
-- Print model summary
-- Test forward pass
-- Verify decoding functions
-- Save architecture diagram
-
-### 3. Test Training Pipeline
-
-```bash
-python test_training.py
-```
-
-This will:
-- Test data generator
-- Train for 1 epoch on small subset
-- Verify all components work together
-
-### 4. Train Model
-
-```bash
-python training.py
-```
-
-**Training Features:**
-- Automatic checkpointing (saves every epoch)
-- Early stopping (patience=15 epochs)
-- Learning rate reduction (patience=7 epochs)
-- Validation evaluation after each epoch
-- TensorBoard logging
-- CSV logging
-
-**Training will save:**
-- `models/model_epoch_XXX.keras` - Checkpoints
-- `models/best_model_cer_XX.XX.keras` - Best model by CER
-- `logs/TIMESTAMP/` - Training logs
-- `logs/TIMESTAMP/training_config.json` - Configuration
-- `logs/TIMESTAMP/training_log.csv` - Metrics per epoch
-
-**Monitor training with TensorBoard:**
-```bash
-tensorboard --logdir=logs/
-```
-
-### 5. Evaluate Model
-
-```bash
-python evaluation.py models/best_model.keras test
-```
-
-This will:
-- Evaluate model on test set
-- Calculate CER, WER, and accuracy
-- Show sample predictions
-- Perform error analysis
-- Save results to `outputs/evaluation/`
-
-**Arguments:**
-- `model_path` - Path to trained model
-- `test_split` - Dataset split: `test`, `validation`, or `train`
-
-### 6. Run Inference
-
-**Demo mode (random test samples):**
-```bash
-python inference.py models/best_model.keras
-```
-
-**Single image mode:**
-```bash
-python inference.py models/best_model.keras path/to/image.png
-```
-
-**In Python code:**
-```python
-from inference import OCRPredictor
-
-# Initialize predictor
-predictor = OCRPredictor('models/best_model.keras')
-
-# Predict from image file
-text, confidence = predictor.predict_image('image.png')
-print(f"Predicted: {text} (Confidence: {confidence:.1f}%)")
-
-# Predict from PIL Image
-from PIL import Image
-image = Image.open('image.png')
-text, confidence = predictor.predict_image(image)
-```
-
-## Configuration
-
-Edit `config.py` to modify hyperparameters:
+### Use PaddleOCR Detection Directly
 
 ```python
-# Image settings
-IMG_HEIGHT = 64                # Target image height
-IMG_WIDTH = 800                # Max width (for reference)
-MAX_TEXT_LENGTH = 128          # Max characters per sample
+from hybrid.only_paddle import PaddleWordDetection
 
-# Training settings
-BATCH_SIZE = 16                # Batch size
-LEARNING_RATE = 0.0005         # Initial learning rate
-EPOCHS = 100                   # Maximum epochs
-EARLY_STOP_PATIENCE = 15       # Early stopping patience
-REDUCE_LR_PATIENCE = 7         # LR reduction patience
+detector = PaddleWordDetection()
+results = detector.detect_words('image.png', save_crops=True, output_dir='crops/')
 
-# Model settings
-RNN_UNITS = 256                # LSTM units
-DROPOUT = 0.25                 # Dropout rate
-
-# Augmentation settings
-AUG_ROTATION_RANGE = 2         # Rotation range (degrees)
-AUG_SCALE_RANGE = (0.95, 1.05) # Scale range
-AUG_NOISE_STD = 0.01           # Noise standard deviation
+for word_info in results['word_crops']:
+    print(word_info['paddle_text'], word_info['box'])
 ```
-
-## Data Augmentation
-
-Training includes these augmentations (50% probability each):
-- **Rotation:** ±2 degrees
-- **Scaling:** 0.95x to 1.05x
-- **Gaussian Noise:** σ=0.01
-
-Augmentation is only applied during training, not validation/testing.
 
 ## Metrics
 
-The system evaluates models using:
+- **Character Error Rate (CER)** — Levenshtein distance at character level
+- **Word Error Rate (WER)** — Levenshtein distance at word level
+- **Exact Match Accuracy** — percentage of perfectly predicted samples
 
-1. **Character Error Rate (CER):**
-   - Levenshtein distance at character level
-   - Lower is better
-
-2. **Word Error Rate (WER):**
-   - Levenshtein distance at word level
-   - Lower is better
-
-3. **Exact Match Accuracy:**
-   - Percentage of perfectly predicted samples
-   - Higher is better
-
-## Expected Results
-
-After training for ~20-30 epochs on the full dataset, you should expect:
-- **Training CER:** 5-10%
-- **Validation CER:** 10-15%
-- **Test CER:** 10-15%
-
-Note: Results may vary based on hyperparameters and training duration.
+Ground truth transcriptions live in `hybrid/ground_truth/`.
 
 ## Troubleshooting
 
-### Out of Memory
-- Reduce `BATCH_SIZE` in `config.py`
-- Reduce image dimensions (though this may hurt accuracy)
+**Low accuracy on cursive handwriting**
+- Ensure the fine-tuned model weights are loaded (not the default printed-text weights)
+- Enable preprocessing (deskew + CLAHE) in the UI sidebar
 
-### Training Too Slow
-- Reduce `EPOCHS` or use early stopping
-- Train on GPU if available
-- Reduce model size (fewer filters/units)
+**No text detected**
+- Check image resolution — PaddleOCR works best at ≥ 150 DPI
+- Lower the confidence threshold in `step_03_ocr.py` (`DEFAULT_CONFIDENCE_THRESHOLD`)
 
-### Poor Accuracy
-- Train for more epochs
-- Increase model capacity
-- Adjust learning rate
-- Check data quality
-
-## File Outputs
-
-### outputs/
-- `character_mappings.json` - Character ↔ index mappings
-- `dataset_samples.png` - Sample dataset visualizations
-- `model_summary.txt` - Model architecture details
-- `evaluation/` - Evaluation results and predictions
-- `inference_demo/` - Inference demo visualizations
-
-### models/
-- `model_epoch_XXX.keras` - Training checkpoints
-- `best_model_cer_XX.XX.keras` - Best model by CER
-- `final_model_TIMESTAMP.keras` - Final trained model
-
-### logs/
-- `TIMESTAMP/` - Training session logs
-- `TIMESTAMP/training_config.json` - Training configuration
-- `TIMESTAMP/training_log.csv` - Per-epoch metrics
-- `TIMESTAMP/training_history.png` - Loss curves
-
-## Technical Details
-
-### Image Preprocessing
-1. Convert to grayscale
-2. Resize height to 64px (maintain aspect ratio)
-3. Normalize pixel values to [-1, 1]
-4. Transpose to (width, height, channels) format
-
-### Batch Padding
-- Images in each batch are padded to the maximum width in that batch
-- Labels are padded to MAX_TEXT_LENGTH (128 characters)
-- Padding value: -1 for images, 0 for labels
-
-### CTC Decoding
-- Greedy decoding (argmax at each timestep)
-- Removes CTC blank tokens (index 0)
-- Collapses consecutive duplicates
+**Out of memory**
+- Process images in smaller crops
+- Reduce input image resolution before passing to the pipeline
 
 ## Credits
 
-- **Dataset:** IAM Handwriting Database (Teklia/IAM-line on HuggingFace)
-- **Architecture:** Based on CRNN paper (Shi et al., 2015)
-- **Framework:** TensorFlow/Keras
-
-## License
-
-This project is for educational purposes. Please respect the IAM dataset license terms.
-
-## Citation
-
-If you use this code, please cite:
-
-```
-@inproceedings{shi2015crnn,
-  title={An End-to-End Trainable Neural Network for Image-based Sequence Recognition and Its Application to Scene Text Recognition},
-  author={Shi, Baoguang and Bai, Xiang and Yao, Cong},
-  booktitle={TPAMI},
-  year={2015}
-}
-```
+- **OCR Engine:** [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) (Baidu, PP-OCRv4)
+- **Architecture:** DB++ detection + SVTR-LCNet recognition
+- **LLM Correction:** Anthropic Claude (claude-opus-4-6)
+- **Framework:** PaddlePaddle
